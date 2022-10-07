@@ -5,3 +5,4 @@ NETReactorSlayer is an open source (GPLv3) deobfuscator and unpacker for [Eziriz
 
 Here, you can find information about it.
 - [Documentation](https://github.com/SychicBoy/NETReactorSlayer/wiki/Documentation)
+- [FAQ](https://github.com/SychicBoy/NETReactorSlayer/wiki/FAQ)
