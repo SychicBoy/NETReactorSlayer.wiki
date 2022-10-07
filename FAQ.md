@@ -8,6 +8,6 @@ Several reasons can cause this problem, such as:
 - Strong-named assembly: Check if the protected file is strong-named and remove the reference to the strong name signature using third-party tools.
 
 ### After deobfuscation, codes remains obfuscated
-Please refer to these links. If you still have problems, [submit an issue](https://github.com/SychicBoy/NETReactorSlayer/issues/new/choose).
+Please refer to the below links. If you still have problems, [submit an issue](https://github.com/SychicBoy/NETReactorSlayer/issues/new/choose).
 - [Supported versions](https://github.com/SychicBoy/NETReactorSlayer/wiki/Documentation#supported-versions)
 - [Code virtualization](https://github.com/SychicBoy/NETReactorSlayer/wiki/Code-Virtualization)
