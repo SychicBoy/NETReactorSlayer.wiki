@@ -1,6 +1,9 @@
 ### Features
 NETReactorSlayer is able to remove/fix all protections of .NET Reactor except [Code Virtualization](https://github.com/SychicBoy/NETReactorSlayer/wiki/Code-Virtualization).
 
+### Supported versions
+NETReactorSlayer supports versions 6.0 and later of the .NET Reactor.
+
 ### Usage
 - **N00b users**: Just drag and drop the obfuscated file onto `NETReactorSlayer.CLI.exe`. A GUI version is also available on the .NET Framework version of NETReactorSlayer.
 
