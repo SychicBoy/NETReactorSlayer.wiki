@@ -32,4 +32,3 @@ NETReactorSlayer supports versions 6.0 and later of the .NET Reactor.
 | `--preserve-all` | Preserve all metadata tokens | &nbsp; &nbsp; &nbsp;&nbsp; False |
 | `--keep-max-stack` | Keep old max stack value | &nbsp; &nbsp; &nbsp;&nbsp; False |
 | `--no-pause` | Close CLI immediately after deobfuscation | &nbsp; &nbsp; &nbsp;&nbsp; False |
-| `--verbose` | Verbose mode | &nbsp; &nbsp; &nbsp;&nbsp; False |
